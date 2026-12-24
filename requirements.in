@@ -1,0 +1,7 @@
+pytest
+requests
+pydantic
+psycopg[binary]
+allure-pytest
+faker
+python-dotenv
