@@ -5,3 +5,4 @@ psycopg[binary]
 allure-pytest
 faker
 python-dotenv
+python-jose[cryptography]
