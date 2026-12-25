@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 15,
+  "title": "Test Game Election 60221",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 500.0,
+  "stock": 1
+}

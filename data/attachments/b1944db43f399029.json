@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 14,
+  "title": "Test Game Story 45993",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1000.0,
+  "stock": 2
+}

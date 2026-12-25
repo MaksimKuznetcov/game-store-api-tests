@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 21,
+  "title": "Test Game Rest 88478",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 400.0,
+  "stock": 5
+}

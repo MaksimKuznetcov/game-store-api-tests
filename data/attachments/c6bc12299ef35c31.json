@@ -1,9 +1,0 @@
-Status: 201
-
-{
-  "id": 3,
-  "game_id": 11,
-  "activation_key": "NW1A-J6TE-690Y",
-  "price_paid": 1200.0,
-  "created_at": "2026-12-25T15:42:16.373592"
-}

@@ -1,9 +1,0 @@
-Status: 201
-
-{
-  "id": 2,
-  "game_id": 7,
-  "activation_key": "3XHJ-ARGY-JDIA",
-  "price_paid": 1200.0,
-  "created_at": "2026-12-25T15:42:15.244648"
-}

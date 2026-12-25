@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 10,
+  "username": "qa_albertortiz_3520",
+  "balance": 0.0,
+  "is_admin": false
+}

@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 7,
+  "username": "<script>alert(1)</script>_487",
+  "balance": 0.0,
+  "is_admin": false
+}
