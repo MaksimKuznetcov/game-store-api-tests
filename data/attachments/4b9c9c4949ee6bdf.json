@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 9,
+  "game_id": 21,
+  "activation_key": "7TRD-ARPI-Y34Y",
+  "price_paid": 400.0,
+  "created_at": "2026-12-25T14:38:27.312353"
+}

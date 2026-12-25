@@ -1,8 +1,0 @@
-{
-  "method": "POST",
-  "url": "http://localhost:8000/api/auth/login",
-  "data": {
-    "username": "ghost_938cf879",
-    "password": "AnyPassword123!"
-  }
-}

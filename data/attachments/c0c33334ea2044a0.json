@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Training 60774",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 500.0,
+    "stock": 0
+  }
+}

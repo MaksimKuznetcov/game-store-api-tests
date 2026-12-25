@@ -1,0 +1,8 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/auth/register",
+  "json": {
+    "username": "admin' OR '1'='1_601",
+    "password": "SafePassword123"
+  }
+}

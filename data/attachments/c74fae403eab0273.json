@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Them 24306",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 500.0,
+    "stock": 5
+  }
+}

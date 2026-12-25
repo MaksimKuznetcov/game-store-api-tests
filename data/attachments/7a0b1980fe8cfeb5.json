@@ -1,0 +1,11 @@
+Status: 200
+
+[
+  {
+    "id": 1,
+    "game_id": 1,
+    "activation_key": "JUXV-S01Z-JG8I",
+    "price_paid": 1599.2,
+    "created_at": "2026-12-25T14:38:18.850314"
+  }
+]

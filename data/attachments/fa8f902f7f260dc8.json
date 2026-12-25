@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Support 8632",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1200.0,
+    "stock": 4
+  }
+}

@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 20,
+  "title": "Test Game Seem 66974",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 999.99,
+  "stock": 5
+}

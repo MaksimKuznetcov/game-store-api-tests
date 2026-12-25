@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Task 43313",
+    "genre": "Action",
+    "price": 1200.0,
+    "stock": 3
+  }
+}

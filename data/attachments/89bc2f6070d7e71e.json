@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 18,
+  "title": "Test Game Serious 42520",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}

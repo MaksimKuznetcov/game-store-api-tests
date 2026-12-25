@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 8,
+  "title": "Admin Game Discover 23248",
+  "genre": "Action",
+  "platform": "PS5",
+  "price": 2490.0,
+  "stock": 7
+}
