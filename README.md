@@ -48,3 +48,5 @@
 ## Отчетность (CI/CD)
 
 Актуальный отчет: [Allure Report (GitHub Pages)](https://maksimkuznetcov.github.io/game-store-api-tests/)
+
+>Пайплайн в GitHub Actions запускается автоматически при каждом пуше в репозиторий приложения `game-store-app` (через `repository_dispatch`), а также при изменениях в самих тестах.
