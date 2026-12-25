@@ -1,0 +1,20 @@
+Status: 200
+
+[
+  {
+    "id": 1,
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1999.0,
+    "stock": 14
+  },
+  {
+    "id": 2,
+    "title": "The Witcher 3: Wild Hunt",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 899.0,
+    "stock": 25
+  }
+]

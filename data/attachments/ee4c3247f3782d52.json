@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Valid Title",
+    "genre": "RPG",
+    "platform": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+    "price": 500
+  }
+}

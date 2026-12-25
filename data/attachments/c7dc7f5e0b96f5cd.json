@@ -1,0 +1,15 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "float_type",
+      "loc": [
+        "body",
+        "amount"
+      ],
+      "msg": "Input should be a valid number",
+      "input": null
+    }
+  ]
+}

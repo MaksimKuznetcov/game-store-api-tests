@@ -1,0 +1,18 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_too_short",
+      "loc": [
+        "body",
+        "password"
+      ],
+      "msg": "String should have at least 4 characters",
+      "input": "123",
+      "ctx": {
+        "min_length": 4
+      }
+    }
+  ]
+}

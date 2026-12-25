@@ -1,0 +1,15 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "amount"
+      ],
+      "msg": "Field required",
+      "input": {}
+    }
+  ]
+}

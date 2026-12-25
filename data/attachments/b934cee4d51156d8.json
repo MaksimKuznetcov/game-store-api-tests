@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 21,
+  "title": "Test Game Space 36568",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 400.0,
+  "stock": 5
+}

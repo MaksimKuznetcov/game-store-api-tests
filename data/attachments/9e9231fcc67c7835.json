@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Space 36568",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 400.0,
+    "stock": 5
+  }
+}

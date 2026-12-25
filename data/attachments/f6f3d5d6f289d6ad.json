@@ -1,0 +1,24 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "float_parsing",
+      "loc": [
+        "body",
+        "price"
+      ],
+      "msg": "Input should be a valid number, unable to parse string as a number",
+      "input": "free"
+    },
+    {
+      "type": "int_parsing",
+      "loc": [
+        "body",
+        "stock"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "input": "many"
+    }
+  ]
+}

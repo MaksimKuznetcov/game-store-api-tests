@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Admin Game Finally 79298",
+    "genre": "Action",
+    "platform": "PS5",
+    "price": 2490.0,
+    "stock": 7
+  }
+}

@@ -1,0 +1,15 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_type",
+      "loc": [
+        "body",
+        "promo_code"
+      ],
+      "msg": "Input should be a valid string",
+      "input": 12345
+    }
+  ]
+}

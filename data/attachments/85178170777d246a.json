@@ -1,0 +1,24 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_type",
+      "loc": [
+        "body",
+        "username"
+      ],
+      "msg": "Input should be a valid string",
+      "input": null
+    },
+    {
+      "type": "string_type",
+      "loc": [
+        "body",
+        "password"
+      ],
+      "msg": "Input should be a valid string",
+      "input": null
+    }
+  ]
+}

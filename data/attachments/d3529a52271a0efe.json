@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 10,
+  "title": "Test Game Less 62365",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}

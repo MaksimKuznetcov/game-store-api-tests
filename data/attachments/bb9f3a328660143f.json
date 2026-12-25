@@ -1,0 +1,18 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_too_long",
+      "loc": [
+        "body",
+        "platform"
+      ],
+      "msg": "String should have at most 30 characters",
+      "input": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "ctx": {
+        "max_length": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "password"
+      ],
+      "msg": "Field required",
+      "input": {
+        "username": "only_user"
+      }
+    }
+  ]
+}

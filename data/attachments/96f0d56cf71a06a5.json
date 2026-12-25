@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 12,
+  "title": "Test Game Ago 13417",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1000.0,
+  "stock": 2
+}

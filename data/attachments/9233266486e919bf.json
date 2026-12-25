@@ -1,0 +1,18 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_too_short",
+      "loc": [
+        "body",
+        "title"
+      ],
+      "msg": "String should have at least 2 characters",
+      "input": "A",
+      "ctx": {
+        "min_length": 2
+      }
+    }
+  ]
+}

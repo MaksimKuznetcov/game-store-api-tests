@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 2,
+  "username": "qa_vnorton_5093",
+  "balance": 0.0,
+  "is_admin": false
+}

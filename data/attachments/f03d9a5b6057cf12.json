@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/orders/buy",
+  "json": {
+    "game_id": 1
+  }
+}

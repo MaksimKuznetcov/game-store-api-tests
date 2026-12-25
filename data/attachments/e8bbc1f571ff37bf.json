@@ -1,0 +1,18 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_too_long",
+      "loc": [
+        "body",
+        "username"
+      ],
+      "msg": "String should have at most 50 characters",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ctx": {
+        "max_length": 50
+      }
+    }
+  ]
+}

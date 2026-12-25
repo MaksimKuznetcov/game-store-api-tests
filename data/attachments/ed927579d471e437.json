@@ -1,0 +1,18 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "less_than_equal",
+      "loc": [
+        "body",
+        "amount"
+      ],
+      "msg": "Input should be less than or equal to 50000",
+      "input": 50000.01,
+      "ctx": {
+        "le": 50000.0
+      }
+    }
+  ]
+}

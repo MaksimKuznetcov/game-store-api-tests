@@ -1,0 +1,15 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "game_id"
+      ],
+      "msg": "Field required",
+      "input": {}
+    }
+  ]
+}

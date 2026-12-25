@@ -1,0 +1,7 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/wallet/topup",
+  "json": {
+    "amount": 50000.01
+  }
+}

@@ -1,0 +1,11 @@
+Status: 200
+
+[
+  {
+    "id": 1,
+    "game_id": 1,
+    "activation_key": "8Q9F-ATUP-17PI",
+    "price_paid": 1599.2,
+    "created_at": "2026-12-25T12:48:13.142265"
+  }
+]

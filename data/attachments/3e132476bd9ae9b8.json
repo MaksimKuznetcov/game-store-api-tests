@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Less 62365",
+    "genre": "Action",
+    "price": 1200.0,
+    "stock": 3
+  }
+}

@@ -1,0 +1,52 @@
+Status: 200
+
+[
+  {
+    "id": 2,
+    "title": "The Witcher 3: Wild Hunt",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 899.0,
+    "stock": 25
+  },
+  {
+    "id": 3,
+    "title": "God of War Ragnarok",
+    "genre": "Action",
+    "platform": "PS5",
+    "price": 3499.0,
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "title": "Hollow Knight",
+    "genre": "Indie",
+    "platform": "PC",
+    "price": 499.0,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "title": "Red Dead Redemption 2",
+    "genre": "Action",
+    "platform": "PC",
+    "price": 2499.0,
+    "stock": 12
+  },
+  {
+    "id": 6,
+    "title": "Hades II",
+    "genre": "Indie",
+    "platform": "PC",
+    "price": 1100.0,
+    "stock": 5
+  },
+  {
+    "id": 1,
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1999.0,
+    "stock": 14
+  }
+]

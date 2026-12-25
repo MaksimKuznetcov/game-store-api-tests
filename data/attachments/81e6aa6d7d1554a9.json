@@ -1,0 +1,30 @@
+Status: 422
+
+{
+  "detail": [
+    {
+      "type": "string_too_short",
+      "loc": [
+        "body",
+        "username"
+      ],
+      "msg": "String should have at least 3 characters",
+      "input": "",
+      "ctx": {
+        "min_length": 3
+      }
+    },
+    {
+      "type": "string_too_short",
+      "loc": [
+        "body",
+        "password"
+      ],
+      "msg": "String should have at least 4 characters",
+      "input": "",
+      "ctx": {
+        "min_length": 4
+      }
+    }
+  ]
+}
