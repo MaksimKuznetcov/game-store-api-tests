@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 18,
+  "title": "Test Game Necessary 60005",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}

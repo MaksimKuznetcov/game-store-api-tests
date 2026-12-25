@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 17,
+  "title": "Test Game As 99482",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 500.0,
+  "stock": 5
+}

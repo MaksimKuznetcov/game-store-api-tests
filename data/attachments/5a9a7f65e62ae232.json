@@ -1,0 +1,18 @@
+Status: 200
+
+[
+  {
+    "id": 8,
+    "game_id": 21,
+    "activation_key": "ZDPJ-A38K-WAWT",
+    "price_paid": 400.0,
+    "created_at": "2026-12-25T13:50:35.989744"
+  },
+  {
+    "id": 9,
+    "game_id": 21,
+    "activation_key": "VMJQ-MSYS-L425",
+    "price_paid": 400.0,
+    "created_at": "2026-12-25T13:50:35.997714"
+  }
+]

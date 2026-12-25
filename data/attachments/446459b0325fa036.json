@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 10,
+  "title": "Test Game Chair 71887",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}

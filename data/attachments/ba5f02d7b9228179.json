@@ -1,6 +1,0 @@
-Status: 200
-
-{
-  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJxYV9ybWlsbHNfNTU5NCIsImV4cCI6MTc5ODIxMDEwMn0.VaVkZWFbUaiCMJ3dnlxe14UjYcKVmpExBcUod7U_sMg",
-  "token_type": "bearer"
-}
