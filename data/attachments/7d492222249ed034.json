@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 7,
+  "title": "Limited Edition 40949",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1200.0,
+  "stock": 1
+}

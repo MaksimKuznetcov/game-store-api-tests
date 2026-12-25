@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 18,
+  "title": "Test Game Impact 61545",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}

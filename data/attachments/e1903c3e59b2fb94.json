@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 21,
+  "title": "Test Game Campaign 83358",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 400.0,
+  "stock": 5
+}

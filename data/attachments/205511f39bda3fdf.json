@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Business 46495",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1200.0,
+    "stock": 4
+  }
+}

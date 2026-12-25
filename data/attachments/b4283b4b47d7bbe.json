@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 5,
+  "username": "qa_lwilliams_7049",
+  "balance": 0.0,
+  "is_admin": false
+}

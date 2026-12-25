@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Book 71409",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 999.99,
+    "stock": 5
+  }
+}

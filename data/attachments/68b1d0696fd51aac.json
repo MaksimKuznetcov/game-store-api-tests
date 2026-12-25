@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 7,
+  "game_id": 15,
+  "activation_key": "U571-9438-K6ZX",
+  "price_paid": 500.0,
+  "created_at": "2026-12-25T15:42:18.319238"
+}

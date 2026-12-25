@@ -1,0 +1,8 @@
+Status: 200
+
+{
+  "id": 38,
+  "username": "qa_kochdaniel_8168",
+  "balance": 100.15,
+  "is_admin": false
+}

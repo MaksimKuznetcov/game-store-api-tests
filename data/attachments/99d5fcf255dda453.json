@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Forbidden Game 35971",
+    "genre": "RPG",
+    "price": 1000.0,
+    "stock": 5
+  }
+}

@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 6,
+  "username": "admin' OR '1'='1_433",
+  "balance": 0.0,
+  "is_admin": false
+}
