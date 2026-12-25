@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 5,
+  "game_id": 13,
+  "activation_key": "RF1M-Z7M7-O40O",
+  "price_paid": 800.0,
+  "created_at": "2026-12-25T18:27:14.104240"
+}

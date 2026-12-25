@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 20,
+  "title": "Test Game Wide 43222",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 999.99,
+  "stock": 5
+}

@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 7,
+  "game_id": 15,
+  "activation_key": "OB63-WF8C-E5NY",
+  "price_paid": 500.0,
+  "created_at": "2026-12-25T18:27:15.052793"
+}

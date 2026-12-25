@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 2,
+  "game_id": 7,
+  "activation_key": "VVO2-V5BT-R9SA",
+  "price_paid": 1200.0,
+  "created_at": "2026-12-25T18:27:12.158725"
+}

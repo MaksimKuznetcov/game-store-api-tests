@@ -1,8 +1,0 @@
-Status: 200
-
-{
-  "id": 23,
-  "username": "qa_smithstephanie_1514",
-  "balance": 100.0,
-  "is_admin": false
-}
