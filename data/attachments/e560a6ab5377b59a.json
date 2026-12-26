@@ -1,0 +1,18 @@
+Status: 200
+
+[
+  {
+    "id": 8,
+    "game_id": 21,
+    "activation_key": "O7CT-YOFS-TIG8",
+    "price_paid": 400.0,
+    "created_at": "2026-12-26T09:14:56.416321"
+  },
+  {
+    "id": 9,
+    "game_id": 21,
+    "activation_key": "QHYF-SIFU-7P1J",
+    "price_paid": 400.0,
+    "created_at": "2026-12-26T09:14:56.421660"
+  }
+]

@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 7,
+  "game_id": 15,
+  "activation_key": "EBCA-8SK6-1YOU",
+  "price_paid": 500.0,
+  "created_at": "2026-12-26T09:14:51.231833"
+}

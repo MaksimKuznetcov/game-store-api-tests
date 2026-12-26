@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 5,
+  "game_id": 13,
+  "activation_key": "R9B3-F3TS-EXO8",
+  "price_paid": 800.0,
+  "created_at": "2026-12-26T09:14:50.425220"
+}

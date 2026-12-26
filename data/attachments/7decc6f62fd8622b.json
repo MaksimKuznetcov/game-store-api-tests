@@ -1,9 +1,0 @@
-Status: 201
-
-{
-  "id": 4,
-  "game_id": 12,
-  "activation_key": "S8ED-NB8E-42C7",
-  "price_paid": 800.0,
-  "created_at": "2026-12-25T18:27:13.646149"
-}

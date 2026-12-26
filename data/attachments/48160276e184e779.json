@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 4,
+  "game_id": 12,
+  "activation_key": "YS19-9A5D-S5CA",
+  "price_paid": 800.0,
+  "created_at": "2026-12-26T09:14:50.012461"
+}

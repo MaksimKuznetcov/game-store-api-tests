@@ -1,8 +1,0 @@
-{
-  "method": "POST",
-  "url": "http://localhost:8000/api/auth/login",
-  "data": {
-    "username": "qa_wturner_2132",
-    "password": "TestPass123!"
-  }
-}

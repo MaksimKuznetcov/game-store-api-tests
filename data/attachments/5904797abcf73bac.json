@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 5,
+  "username": "qa_shortrebecca_8090",
+  "balance": 0.0,
+  "is_admin": false
+}

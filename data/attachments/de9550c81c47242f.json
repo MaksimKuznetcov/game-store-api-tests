@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 13,
+  "title": "Test Game Pattern 98871",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1000.0,
+  "stock": 2
+}

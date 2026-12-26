@@ -1,0 +1,8 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/auth/login",
+  "data": {
+    "username": "e2e_buyer_44674",
+    "password": "BuyerPassword123!"
+  }
+}

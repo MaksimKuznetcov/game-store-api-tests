@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 3,
+  "game_id": 11,
+  "activation_key": "IWVN-TFDX-1BBO",
+  "price_paid": 1200.0,
+  "created_at": "2026-12-26T09:14:49.615542"
+}

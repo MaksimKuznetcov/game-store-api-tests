@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Yet 8087",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1500.0,
+    "stock": 5
+  }
+}
