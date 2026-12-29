@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Quite 43208",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 1000.0,
+    "stock": 2
+  }
+}
