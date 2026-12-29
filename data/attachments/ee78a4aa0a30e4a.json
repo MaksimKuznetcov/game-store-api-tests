@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 2,
+  "game_id": 7,
+  "activation_key": "07UF-3V3U-XMSG",
+  "price_paid": 1200.0,
+  "created_at": "2026-12-29T05:43:07.326220"
+}

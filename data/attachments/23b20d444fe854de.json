@@ -1,0 +1,8 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/auth/register",
+  "json": {
+    "username": "qa_wendy74_6545",
+    "password": "TestPass123!"
+  }
+}
