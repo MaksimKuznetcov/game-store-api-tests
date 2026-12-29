@@ -1,0 +1,12 @@
+Status: 200
+
+[
+  {
+    "id": 3,
+    "title": "God of War Ragnarok",
+    "genre": "Action",
+    "platform": "PS5",
+    "price": 3499.0,
+    "stock": 8
+  }
+]

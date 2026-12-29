@@ -1,0 +1,8 @@
+Status: 201
+
+{
+  "id": 4,
+  "username": "u81aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "balance": 0.0,
+  "is_admin": false
+}

@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 17,
+  "title": "Test Game Both 65014",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 500.0,
+  "stock": 5
+}
