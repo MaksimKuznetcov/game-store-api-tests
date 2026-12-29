@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8000/api/games",
+  "json": {
+    "title": "Test Game Part 24695",
+    "genre": "RPG",
+    "platform": "PC",
+    "price": 400.0,
+    "stock": 5
+  }
+}

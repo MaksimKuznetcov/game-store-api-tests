@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 4,
+  "game_id": 12,
+  "activation_key": "1Y0D-M2II-HW8Q",
+  "price_paid": 800.0,
+  "created_at": "2026-12-29T12:39:25.639152"
+}

@@ -1,0 +1,18 @@
+Status: 200
+
+[
+  {
+    "id": 8,
+    "game_id": 21,
+    "activation_key": "HYMG-R2G3-MW7L",
+    "price_paid": 400.0,
+    "created_at": "2026-12-29T12:39:34.370928"
+  },
+  {
+    "id": 9,
+    "game_id": 21,
+    "activation_key": "QJ1V-LPW6-7FL4",
+    "price_paid": 400.0,
+    "created_at": "2026-12-29T12:39:34.377435"
+  }
+]

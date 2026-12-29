@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 6,
+  "game_id": 14,
+  "activation_key": "B621-XFSP-OFYZ",
+  "price_paid": 800.0,
+  "created_at": "2026-12-29T12:39:26.750582"
+}

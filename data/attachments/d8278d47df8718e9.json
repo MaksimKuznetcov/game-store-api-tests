@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 5,
+  "game_id": 13,
+  "activation_key": "F4U3-W6XH-GG0H",
+  "price_paid": 800.0,
+  "created_at": "2026-12-29T12:39:26.193282"
+}

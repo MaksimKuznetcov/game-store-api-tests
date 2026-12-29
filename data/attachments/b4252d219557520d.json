@@ -1,0 +1,9 @@
+Status: 201
+
+{
+  "id": 7,
+  "game_id": 15,
+  "activation_key": "EUHN-ET8V-I6V3",
+  "price_paid": 500.0,
+  "created_at": "2026-12-29T12:39:27.308604"
+}

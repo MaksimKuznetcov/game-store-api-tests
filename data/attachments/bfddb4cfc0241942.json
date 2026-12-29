@@ -1,0 +1,8 @@
+Status: 200
+
+{
+  "id": 21,
+  "username": "qa_john58_9078",
+  "balance": 500.0,
+  "is_admin": false
+}

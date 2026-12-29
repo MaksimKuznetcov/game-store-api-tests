@@ -1,0 +1,10 @@
+Status: 201
+
+{
+  "id": 18,
+  "title": "Test Game Help 36929",
+  "genre": "RPG",
+  "platform": "PC",
+  "price": 1500.0,
+  "stock": 5
+}
