@@ -6,6 +6,12 @@ on:
   pull_request:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      buggy_mode:
+        description: 'Run tests against buggy app_buggy version'
+        required: true
+        type: boolean
+        default: false
   repository_dispatch:
     types: [ app-updated ]
 
@@ -28,6 +34,8 @@ jobs:
 
       - name: Start application and PostgreSQL via Docker Compose
         working-directory: game-store-app
+        env:
+          APP_DIR: ${{ (github.event.inputs.buggy_mode == 'true' || github.event.client_payload.buggy_mode == 'true') && 'app_buggy' || 'app' }}
         run: docker compose up -d --build
 
       - name: Wait for API healthcheck
@@ -86,7 +94,7 @@ jobs:
 
 
       - name: Deploy Allure Report to GitHub Pages
-        if: always() && (github.ref == 'refs/heads/main' || github.event_name == 'repository_dispatch')
+        if: always() && (github.ref == 'refs/heads/main' || github.event_name == 'repository_dispatch' || github.event_name == 'workflow_dispatch')
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
